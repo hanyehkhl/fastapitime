@@ -18,3 +18,4 @@ dependencies = [
 dev = [
     "pytest"
 ]
+notebook = ["ipykernel", "httpx2"]

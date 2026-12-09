@@ -7,3 +7,6 @@ dependencies = [
     "uvicorn[standard]",
     "httpx"
 ]
+
+[dependency-groups]
+notebook = ["ipykernel"]

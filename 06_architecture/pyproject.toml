@@ -13,3 +13,4 @@ dev = [
     "pytest",
     "httpx2"
 ]
+notebook = ["ipykernel"]

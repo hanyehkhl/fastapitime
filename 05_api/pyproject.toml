@@ -7,3 +7,6 @@ dependencies = [
     "uvicorn[standard]",
     "pydantic>=2,<3"
 ]
+
+[dependency-groups]
+notebook = ["ipykernel", "httpx"]

@@ -6,3 +6,6 @@ dependencies = [
     "fastapi",
     "uvicorn[standard]"
 ]
+
+[dependency-groups]
+notebook = ["ipykernel", "httpx2"]

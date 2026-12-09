@@ -13,6 +13,18 @@ uv sync --locked
 uv run --locked python --version
 ```
 
+## نوت‌بوک مثال‌ها
+
+[باز کردن مثال‌های فصل](./examples.ipynb)
+
+از پوشهٔ همین فصل محیط نوت‌بوک را آماده کنید. فایل را در VS Code باز کنید، از Select Kernel پایتون `.venv/Scripts/python.exe` همین فصل را برگزینید و سلول‌ها را به ترتیب اجرا کنید.
+
+```powershell
+uv sync --locked --group notebook
+```
+
+نام و جای فایل‌های دمو داخل نوت‌بوک آمده است تا بتوانید هنگام ضبط آن‌ها را در پروژه بسازید.
+
 ## جلسه‌ها
 
 - [۱. تبدیل مدل به سرویس Inference](lessons/01_inference/README.md)
