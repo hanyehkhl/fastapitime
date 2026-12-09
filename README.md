@@ -45,7 +45,10 @@ Set-Location .\01_web
 uv sync --locked
 uv run --locked python --version
 ```
-
+برای شروع، در پوشهٔ فصل `uv sync --locked --group notebook` را اجرا کن.
+را بزن و در VS Code کرنل .venv/Scripts/python.exe همان فصل را انتخاب کن.
+cd 01_web
+uv sync --locked --group notebook
 پس از ساخت `main.py` برای جلسهٔ اولین API با FastAPI، از همان پوشهٔ فصل سرور را اجرا کنید و `http://127.0.0.1:8000/docs` را در مرورگر باز کنید.
 
 ```powershell
