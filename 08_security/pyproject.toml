@@ -1,0 +1,20 @@
+[project]
+name = "fastshop-08-security"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pwdlib[argon2]",
+    "pyjwt[crypto]",
+    "python-multipart",
+    "sqlalchemy>=2,<3",
+    "psycopg[binary]",
+    "httpx"
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "httpx2"
+]

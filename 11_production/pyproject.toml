@@ -1,0 +1,21 @@
+[project]
+name = "fastshop-11-production"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic-settings",
+    "sqlalchemy>=2,<3",
+    "psycopg[binary]",
+    "alembic",
+    "redis",
+    "prometheus-client"
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "httpx2",
+    "locust"
+]

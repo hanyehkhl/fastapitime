@@ -1,0 +1,20 @@
+[project]
+name = "fastshop-12-ai"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic-settings",
+    "openai",
+    "httpx",
+    "sqlalchemy>=2,<3",
+    "psycopg[binary]",
+    "pyjwt[crypto]",
+    "prometheus-client"
+]
+
+[dependency-groups]
+dev = [
+    "pytest"
+]
