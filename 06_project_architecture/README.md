@@ -34,13 +34,13 @@ uv sync --locked --group notebook
 
 ## جلسه‌ها؛ به ترتیب اجرا کن
 
-- [۱. چرا معماری اهمیت دارد؟](lessons/01_before-refactor/README.md)
-- [۲. APIRouter؛ جداسازی مسیرها](lessons/02_routers/README.md)
-- [۳. Service Layer؛ قوانین تخفیف](lessons/03_services/README.md)
-- [۴. Repository Pattern](lessons/04_repositories/README.md)
-- [۵. Dependency Injection از صفر](lessons/05_dependency-injection/README.md)
-- [۶. Depends و چرخه عمر](lessons/06_depends-lifecycle/README.md)
-- [۷. بازطراحی پروژه فروشگاه](lessons/07_refactor/README.md)
+- [1. چرا معماری اهمیت دارد؟](lessons/01_before-refactor/README.md)
+- [2. APIRouter؛ جداسازی مسیرها](lessons/02_routers/README.md)
+- [3. Service Layer؛ قوانین تخفیف](lessons/03_services/README.md)
+- [4. Repository Pattern](lessons/04_repositories/README.md)
+- [5. Dependency Injection از صفر](lessons/05_dependency-injection/README.md)
+- [6. Depends و چرخه عمر](lessons/06_depends-lifecycle/README.md)
+- [7. بازطراحی پروژه فروشگاه](lessons/07_refactor/README.md)
 
 قبلی: [Async و هم‌زمانی درخواست‌ها](../05_async_concurrency/README.md) | بعدی: [دیتابیس، موجودی و سفارش](../07_database_orders/README.md)
 

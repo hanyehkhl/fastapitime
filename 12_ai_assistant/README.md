@@ -34,13 +34,13 @@ uv sync --locked --group notebook
 
 ## جلسه‌ها؛ به ترتیب اجرا کن
 
-- [۱. تبدیل مدل به سرویس Inference](lessons/01_inference/README.md)
-- [۲. اتصال FastAPI به LLM](lessons/02_llm-provider/README.md)
-- [۳. Session و تاریخچه گفتگو](lessons/03_conversation-history/README.md)
-- [۴. Streaming پاسخ مدل](lessons/04_model-streaming/README.md)
-- [۵. Embedding و RAG محصولات](lessons/05_embeddings-rag/README.md)
-- [۶. ابزارهای AI Agent](lessons/06_agent-tools/README.md)
-- [۷. معماری و استقرار دستیار](lessons/07_assistant-staging/README.md)
+- [1. تبدیل مدل به سرویس Inference](lessons/01_inference/README.md)
+- [2. اتصال FastAPI به LLM](lessons/02_llm-provider/README.md)
+- [3. Session و تاریخچه گفتگو](lessons/03_conversation-history/README.md)
+- [4. Streaming پاسخ مدل](lessons/04_model-streaming/README.md)
+- [5. Embedding و RAG محصولات](lessons/05_embeddings-rag/README.md)
+- [6. ابزارهای AI Agent](lessons/06_agent-tools/README.md)
+- [7. معماری و استقرار دستیار](lessons/07_assistant-staging/README.md)
 
 قبلی: [استقرار، پایش و مقیاس‌پذیری](../11_production_deployment/README.md) | بعدی: پروژهٔ پایانی و ارزیابی
 

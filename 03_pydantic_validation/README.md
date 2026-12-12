@@ -34,13 +34,13 @@ uv sync --locked --group notebook
 
 ## جلسه‌ها؛ به ترتیب اجرا کن
 
-- [۱. چرا اعتبارسنجی لازم است؟](lessons/01_validation/README.md)
-- [۲. BaseModel و تبدیل نوع](lessons/02_basemodel/README.md)
-- [۳. Field و Annotated](lessons/03_fields/README.md)
-- [۴. Field Validator](lessons/04_field-validator/README.md)
-- [۵. Model Validator](lessons/05_model-validator/README.md)
-- [۶. Nested Models؛ سبد خرید](lessons/06_nested-models/README.md)
-- [۷. Serialization و Settings](lessons/07_serialization-settings/README.md)
+- [1. چرا اعتبارسنجی لازم است؟](lessons/01_validation/README.md)
+- [2. BaseModel و تبدیل نوع](lessons/02_basemodel/README.md)
+- [3. Field و Annotated](lessons/03_fields/README.md)
+- [4. Field Validator](lessons/04_field-validator/README.md)
+- [5. Model Validator](lessons/05_model-validator/README.md)
+- [6. Nested Models برای سبد خرید](lessons/06_nested-models/README.md)
+- [7. Serialization و Settings](lessons/07_serialization-settings/README.md)
 
 قبلی: [پایتون کاربردی برای فروشگاه](../02_python_essentials/README.md) | بعدی: [طراحی API کاتالوگ فروشگاه](../04_api_catalog/README.md)
 

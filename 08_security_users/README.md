@@ -34,14 +34,14 @@ uv sync --locked --group notebook
 
 ## جلسه‌ها؛ به ترتیب اجرا کن
 
-- [۱. Authentication و Authorization](lessons/01_auth-authz/README.md)
-- [۲. Password Hashing](lessons/02_password-hashing/README.md)
-- [۳. طراحی Login](lessons/03_login/README.md)
-- [۴. JWT؛ ساختار و اعتبارسنجی](lessons/04_jwt/README.md)
-- [۵. Access Token و Refresh Token](lessons/05_refresh-tokens/README.md)
-- [۶. RBAC و مالکیت منابع](lessons/06_rbac-ownership/README.md)
-- [۷. OAuth2 و OIDC](lessons/07_oauth2-oidc/README.md)
-- [۸. CORS، Rate Limit و چک امنیت](lessons/08_cors-rate-limit/README.md)
+- [1. Authentication و Authorization](lessons/01_auth-authz/README.md)
+- [2. Password Hashing](lessons/02_password-hashing/README.md)
+- [3. طراحی Login](lessons/03_login/README.md)
+- [4. JWT، ساختار و اعتبارسنجی](lessons/04_jwt/README.md)
+- [5. Access Token و Refresh Token](lessons/05_refresh-tokens/README.md)
+- [6. RBAC و مالکیت منابع](lessons/06_rbac-ownership/README.md)
+- [7. OAuth2 و OIDC](lessons/07_oauth2-oidc/README.md)
+- [8. CORS، Rate Limit و چک امنیت](lessons/08_cors-rate-limit/README.md)
 
 قبلی: [دیتابیس، موجودی و سفارش](../07_database_orders/README.md) | بعدی: [تست رفتار فروشگاه و کیفیت](../09_testing_quality/README.md)
 

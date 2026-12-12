@@ -34,14 +34,14 @@ uv sync --locked --group notebook
 
 ## جلسه‌ها؛ به ترتیب اجرا کن
 
-- [۱. Background Tasks و ایمیل](lessons/01_background-tasks/README.md)
-- [۲. Celery و صف وظایف](lessons/02_celery-worker/README.md)
-- [۳. Redis و Cache](lessons/03_redis-cache/README.md)
-- [۴. Middleware و Request ID](lessons/04_middleware/README.md)
-- [۵. Pagination، Sorting و Filtering](lessons/05_pagination/README.md)
-- [۶. آپلود و دانلود فایل](lessons/06_uploads-downloads/README.md)
-- [۷. WebSocket و وضعیت زنده سفارش](lessons/07_websocket/README.md)
-- [۸. Streaming و Server-Sent Events](lessons/08_server-sent-events/README.md)
+- [1. Background Tasks و ایمیل](lessons/01_background-tasks/README.md)
+- [2. Celery و صف وظایف](lessons/02_celery-worker/README.md)
+- [3. Redis و Cache](lessons/03_redis-cache/README.md)
+- [4. Middleware و Request ID](lessons/04_middleware/README.md)
+- [5. Pagination، Sorting و Filtering](lessons/05_pagination/README.md)
+- [6. آپلود و دانلود فایل](lessons/06_uploads-downloads/README.md)
+- [7. WebSocket و وضعیت زندهٔ سفارش](lessons/07_websocket/README.md)
+- [8. Streaming و Server-Sent Events](lessons/08_server-sent-events/README.md)
 
 قبلی: [تست رفتار فروشگاه و کیفیت](../09_testing_quality/README.md) | بعدی: [استقرار، پایش و مقیاس‌پذیری](../11_production_deployment/README.md)
 

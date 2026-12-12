@@ -34,14 +34,14 @@ uv sync --locked --group notebook
 
 ## جلسه‌ها؛ به ترتیب اجرا کن
 
-- [۱. طراحی دیتابیس فروشگاه](lessons/01_database-design/README.md)
-- [۲. SQLAlchemy و ORM](lessons/02_sqlalchemy-orm/README.md)
-- [۳. Session و AsyncSession](lessons/03_sessions/README.md)
-- [۴. CRUD با Repository](lessons/04_repository-crud/README.md)
-- [۵. روابط سفارش و محصولات](lessons/05_relationships/README.md)
-- [۶. Transaction، Lock و Rollback](lessons/06_transactions/README.md)
-- [۷. Migration با Alembic](lessons/07_migrations/README.md)
-- [۸. Index، Pool و N+1](lessons/08_query-performance/README.md)
+- [1. طراحی دیتابیس فروشگاه](lessons/01_database-design/README.md)
+- [2. SQLAlchemy و ORM](lessons/02_sqlalchemy-orm/README.md)
+- [3. Session و AsyncSession](lessons/03_sessions/README.md)
+- [4. CRUD با Repository](lessons/04_repository-crud/README.md)
+- [5. روابط سفارش و محصولات](lessons/05_relationships/README.md)
+- [6. Transaction، Lock و Rollback](lessons/06_transactions/README.md)
+- [7. Migration با Alembic](lessons/07_migrations/README.md)
+- [8. Index، Pool و N+1](lessons/08_query-performance/README.md)
 
 قبلی: [رشد تدریجی معماری پروژه](../06_project_architecture/README.md) | بعدی: [کاربران و امنیت فروشگاه](../08_security_users/README.md)
 

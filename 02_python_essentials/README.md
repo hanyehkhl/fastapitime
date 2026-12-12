@@ -34,12 +34,12 @@ uv sync --locked --group notebook
 
 ## جلسه‌ها؛ به ترتیب اجرا کن
 
-- [۱. Type Hint؛ قرارداد ورودی](lessons/01_type-hints/README.md)
-- [۲. مدیریت خطا؛ سفارش نامعتبر](lessons/02_errors/README.md)
-- [۳. Decorator؛ زمان‌سنجی](lessons/03_decorators/README.md)
-- [۴. Generator؛ پردازش داده حجیم](lessons/04_generators/README.md)
-- [۵. Context Manager؛ منابع](lessons/05_context-managers/README.md)
-- [۶. ساختار پروژه و محیط مجازی](lessons/06_project-layout/README.md)
+- [1. Type Hint و قرارداد ورودی](lessons/01_type-hints/README.md)
+- [2. مدیریت خطا برای سفارش نامعتبر](lessons/02_errors/README.md)
+- [3. Decorator برای زمان‌سنجی](lessons/03_decorators/README.md)
+- [4. Generator برای پردازش دادهٔ حجیم](lessons/04_generators/README.md)
+- [5. Context Manager برای مدیریت منابع](lessons/05_context-managers/README.md)
+- [6. ساختار پروژه و محیط مجازی](lessons/06_project-layout/README.md)
 
 قبلی: [مبانی وب و اولین API](../01_web_foundations/README.md) | بعدی: [اعتبارسنجی کتاب و لوازم‌تحریر](../03_pydantic_validation/README.md)
 

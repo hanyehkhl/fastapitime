@@ -34,14 +34,14 @@ uv sync --locked --group notebook
 
 ## جلسه‌ها؛ به ترتیب اجرا کن
 
-- [۱. Blocking و Non-blocking](lessons/01_blocking/README.md)
-- [۲. Process و Thread](lessons/02_threads-processes/README.md)
-- [۳. Concurrency در مقابل Parallelism](lessons/03_concurrency-parallelism/README.md)
-- [۴. Coroutine و Event Loop](lessons/04_coroutines-event-loop/README.md)
-- [۵. Async و Await در درخواست HTTP](lessons/05_async-http/README.md)
-- [۶. AsyncIO؛ اجرای چند وظیفه](lessons/06_asyncio-gather/README.md)
-- [۷. Starlette، ASGI و Uvicorn](lessons/07_asgi-uvicorn/README.md)
-- [۸. آزمایش تحت بار](lessons/08_load-comparison/README.md)
+- [1. Blocking و Non-blocking](lessons/01_blocking/README.md)
+- [2. Process و Thread](lessons/02_threads-processes/README.md)
+- [3. Concurrency در مقابل Parallelism](lessons/03_concurrency-parallelism/README.md)
+- [4. Coroutine و Event Loop](lessons/04_coroutines-event-loop/README.md)
+- [5. Async و Await در درخواست HTTP](lessons/05_async-http/README.md)
+- [6. AsyncIO؛ اجرای چند وظیفه](lessons/06_asyncio-gather/README.md)
+- [7. Starlette، ASGI و Uvicorn](lessons/07_asgi-uvicorn/README.md)
+- [8. آزمایش تحت بار](lessons/08_load-comparison/README.md)
 
 قبلی: [طراحی API کاتالوگ فروشگاه](../04_api_catalog/README.md) | بعدی: [رشد تدریجی معماری پروژه](../06_project_architecture/README.md)
 

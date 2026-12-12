@@ -34,14 +34,14 @@ uv sync --locked --group notebook
 
 ## جلسه‌ها؛ به ترتیب اجرا کن
 
-- [۱. Development در برابر Production](lessons/01_health-settings/README.md)
-- [۲. Dockerfile](lessons/02_dockerfile/README.md)
-- [۳. Docker Compose و سرویس‌ها](lessons/03_compose/README.md)
-- [۴. Uvicorn Workers و منابع](lessons/04_workers/README.md)
-- [۵. Nginx، Reverse Proxy و HTTPS](lessons/05_nginx-https/README.md)
-- [۶. CI/CD و انتشار](lessons/06_ci-cd/README.md)
-- [۷. Logging و Monitoring](lessons/07_logging-monitoring/README.md)
-- [۸. Prometheus، Grafana و تحلیل عملکرد](lessons/08_prometheus-grafana/README.md)
+- [1. Development در برابر Production](lessons/01_health-settings/README.md)
+- [2. Dockerfile](lessons/02_dockerfile/README.md)
+- [3. Docker Compose و سرویس‌ها](lessons/03_compose/README.md)
+- [4. Uvicorn Workers و منابع](lessons/04_workers/README.md)
+- [5. Nginx، Reverse Proxy و HTTPS](lessons/05_nginx-https/README.md)
+- [6. CI/CD و انتشار](lessons/06_ci-cd/README.md)
+- [7. Logging و Monitoring](lessons/07_logging-monitoring/README.md)
+- [8. Prometheus، Grafana و تحلیل عملکرد](lessons/08_prometheus-grafana/README.md)
 
 قبلی: [امکانات پیشرفته و پایداری خرید](../10_advanced_features/README.md) | بعدی: [دستیار هوشمند کتاب و لوازم‌تحریر](../12_ai_assistant/README.md)
 

@@ -34,11 +34,11 @@ uv sync --locked --group notebook
 
 ## جلسه‌ها؛ به ترتیب اجرا کن
 
-- [۱. سفر یک درخواست از مرورگر تا سرور](lessons/01_http-request/README.md)
-- [۲. کالبدشکافی HTTP](lessons/02_http-methods-status/README.md)
-- [۳. JSON؛ زبان مشترک سرویس‌ها](lessons/03_json/README.md)
-- [۴. REST در برابر GraphQL](lessons/04_rest-graphql/README.md)
-- [۵. اولین API با FastAPI](lessons/05_first-fastapi/README.md)
+- [1. سفر یک درخواست از مرورگر تا سرور](lessons/01_http-request/README.md)
+- [2. کالبدشکافی HTTP](lessons/02_http-methods-status/README.md)
+- [3. JSON، زبان مشترک سرویس‌ها](lessons/03_json/README.md)
+- [4. REST در برابر GraphQL](lessons/04_rest-graphql/README.md)
+- [5. اولین API با FastAPI](lessons/05_first-fastapi/README.md)
 
 قبلی: شروع مسیر | بعدی: [پایتون کاربردی برای فروشگاه](../02_python_essentials/README.md)
 

@@ -34,13 +34,13 @@ uv sync --locked --group notebook
 
 ## جلسه‌ها؛ به ترتیب اجرا کن
 
-- [۱. طراحی Endpointهای فروشگاه](lessons/01_endpoint-design/README.md)
-- [۲. Path Parameter؛ شناسه محصول](lessons/02_path-parameters/README.md)
-- [۳. Query Parameter؛ فیلتر و جست‌وجو](lessons/03_query-parameters/README.md)
-- [۴. Request Body؛ ثبت و ویرایش](lessons/04_request-body/README.md)
-- [۵. Header و Cookie](lessons/05_headers-cookies/README.md)
-- [۶. Response Model و Status Code](lessons/06_response-models/README.md)
-- [۷. Swagger، OpenAPI و مدیریت خطا](lessons/07_openapi-errors/README.md)
+- [1. طراحی Endpointهای فروشگاه](lessons/01_endpoint-design/README.md)
+- [2. Path Parameter؛ شناسه محصول](lessons/02_path-parameters/README.md)
+- [3. Query Parameter؛ فیلتر و جست‌وجو](lessons/03_query-parameters/README.md)
+- [4. Request Body؛ ثبت و ویرایش](lessons/04_request-body/README.md)
+- [5. Header و Cookie](lessons/05_headers-cookies/README.md)
+- [6. Response Model و Status Code](lessons/06_response-models/README.md)
+- [7. Swagger، OpenAPI و مدیریت خطا](lessons/07_openapi-errors/README.md)
 
 قبلی: [اعتبارسنجی کتاب و لوازم‌تحریر](../03_pydantic_validation/README.md) | بعدی: [Async و هم‌زمانی درخواست‌ها](../05_async_concurrency/README.md)
 
